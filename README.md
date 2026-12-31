@@ -1,2 +1,2 @@
-# My_first_project
+# python project for medical waste segeration
 my first github repository
